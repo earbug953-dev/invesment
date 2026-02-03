@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sunhill Indices Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/chart.js"></script>
+  <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+  <link rel="stylesheet" href="css/api.css">
+  
+</head>
+<body>
+  
+    <div class="header">
+      <h1>Sunhill Major Indices</h1>
+      <p>Live market data powered by TradingView widgets and APIs</p>
+    </div>
+
+    <div class="indices-grid" id="indicesGrid">
+      <!-- Cards will be populated by JS -->
+    </div>
+
+    <section class="chart-container container"> 
+      
+      <p style="text-align: start; margin-bottom: 20px; font-size: 15px; color: gray;">ACCOUNT BALANCE</p>
+       
+                <h1>$0.00</h1>
+               
+                <p class="pp"><span><i class="uil uil-arrow-up"></i> Up by $0.00 </span>since you began investing</p>    
+                    
+               
+        
+
+      <canvas id="indicesChart"></canvas>
+      <!-- TradingView Widget for Interactive Chart -->
+       
+        <div class="tradingview-widget-container">
+            
+            <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-advanced-chart.js" async>
+            {
+                "width": 450,
+                "height": 250,
+                "symbol": "FX:GBPUSD", 
+                "interval": "D",
+                "timezone": "Etc/UTC",
+                "theme": "dark",
+                "style": "1",
+                "locale": "en",
+                "toolbar_bg": "#000000",
+                "enable_publishing": false,
+                "hide_top_toolbar": false,
+                "hide_legend": false,
+                "save_image": false
+            }
+            </script>
+            
+
+
+            
+        </div>
+
+        <div class="total">
+              <div class="total-con">
+                <div class="total-sub">
+                <h3>$0.00</h3>
+                <p>TOTAL DEPOSITS</p>
+                </div>
+                <div class="total-i">
+                  <i class="uil uil-suitcase"></i>
+                </div>
+              </div>
+
+              <div class="total-con">
+                <div class="total-sub">
+                <h3>$0.00</h3>
+                <p>TOTAL BONUS</p>
+                </div>
+                <div class="total-i">
+                  <i class="uil uil-gift"></i>
+                </div>
+              </div>
+
+              <div class="total-con">
+                <div class="total-sub">
+                <h3>$0.00</h3>
+                <p>TOTAL PROFIT</p>
+                </div>
+                <div class="total-i">
+                  <i class="uil uil-chart-line"></i>
+                </div>
+              </div>
+
+              <div class="total-con">
+                <div class="total-sub">
+                <h3>$0.00</h3>
+                <p>WITHDRAWALS</p>
+                </div>
+                <div class="total-i">
+                  <i class="uil uil-coins"></i>
+                </div>
+              </div>
+
+
+            </div>
+    </section>
+
+    <section class="invesment ">
+      <div class="invesment-main container">
+        <h2>Active Investments</h2>
+        <div class="invesment-con">
+          <p>You do not have an active investment at the moment.</p>
+          <a href="">invest</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- <section class="recent">
+      <div class="recent-main container">
+        <h2>Recent Transactions</h2>
+        <div class="recent-con"> 
+          <div class="recent-btn">
+            <button>Deposit</button>
+            <button>Withdraw</button>
+          </div>
+
+        </div>
+    </section> -->
+
+
+
+    <section class="market container">
+      <div class="new-m">
+        <h2>Market Overview</h2>
+        <div class="tradingview-widget-container">
+          <div class="tradingview-widget-container__widget"></div>
+
+          <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-market-overview.js" async>
+          {
+            "colorTheme": "dark",
+            "dateRange": "1D",
+            "showChart": false,
+            "locale": "en",
+            "isTransparent": false,
+            "showSymbolLogo": true,
+            "width": "650",
+            "height": "450",
+            "backgroundColor": "#1D1D1D",
+            "gridLineColor": "rgba(255, 255, 255, 0.06)",
+
+            "tabs": [
+              {
+                "title": "Crypto",
+                "symbols": [
+                  { "s": "BITSTAMP:BTCUSD",  "d": "Bitcoin / TetherUS" },
+                  { "s": "BITSTAMP:ETHUSD",  "d": "Ethereum / TetherUS" },
+                  { "s": "BINANCE:USDTUSD",  "d": "USDT.D" },
+                  { "s": "BINANCE:BNBUSD",   "d": "BNBUSD" },
+                  { "s": "BINANCE:USDCUSD",  "d": "USDC" },
+                  { "s": "BINANCE:XRPUSD",   "d": "XRPUSD" },
+                  { "s": "BINANCE:SOLUSD",   "d": "Solana" },
+                  { "s": "BINANCE:ADAUSD",   "d": "Cardano" },
+                  { "s": "BINANCE:DOGEUSD",  "d": "Dogecoin" }
+                ]
+              }
+            ]
+          }
+          </script>
+        </div>
+      </div>
+      <div class="new-m">
+        <h2>Market News</h2>
+            <!-- TradingView Market News – Exactly like your screenshot -->
+            <div class="tradingview-widget-container" style="height: 560px; margin-top: 20px;">
+              <div class="tradingview-widget-container__widget"></div>
+
+              <script type="text/javascript" src="https://s3.tradingview.com/external-embedding/embed-widget-timeline.js" async>
+              {
+                "feedMode": "market",
+                "market": "crypto",
+                "colorTheme": "dark",
+                "isTransparent": false,
+                "displayMode": "regular",
+                "width": "650",
+                "height": "450",
+                "locale": "en",
+                "backgroundColor": "#1D1D1D"
+              }
+              </script>
+            </div>
+      </div>
+
+    </section>
+  
+
+  <script>
+    // Free Indices API from indices-api.com (no key needed)
+    const API_URL = 'https://indices-api.com/api/latest';
+
+    const indices = [
+      { key: 'EUR/USD', id: 'FX:EURUSD', iconClass: 'eurusd', color: '#26A17B' },
+      { key: 'NASDAQ Composite', id: 'NASDAQ COMPOSITE', iconClass: 'nasdaq', color: '#059669' },
+      { key: 'Dow Jones', id: 'DOW JONES INDUSTRIAL AVERAGE', iconClass: 'dow', color: '#3b82f6' },
+      { key: 'Nikkei 225', id: 'NIKKEI 225', iconClass: 'nikkei', color: '#ea580c' },
+      { key: 'DAX', id: 'DAX PERFORMANCE', iconClass: 'dax', color: '#8b5cf6' },
+      { key: 'FTSE 100', id: 'FTSE 100', iconClass: 'ftse', color: '#84cc16' }
+    ];
+
+    // Fetch live data
+    async function fetchIndices() {
+      try {
+        const response = await fetch(API_URL);
+        const data = await response.json();
+        const rates = data.rates;
+
+        const grid = document.getElementById('indicesGrid');
+        grid.innerHTML = '';
+
+        indices.forEach(index => {
+          const value = rates[index.id] || 'N/A';
+          // Mock change % (in real app, fetch historical for calc)
+          const change = Math.random() > 0.5 ? (Math.random() * 2).toFixed(2) : `-${(Math.random() * 2).toFixed(2)}`;
+          const isPositive = change > 0;
+          const changePoints = Math.random() * 100;
+
+          const card = document.createElement('div');
+          card.className = 'index-card';
+          card.innerHTML = `
+            <div class="index-header">
+              <div class="index-icon ${index.iconClass}" style="background: ${index.color};">${index.id.charAt(0)}</div>
+              <div>
+                <div class="index-name">${index.key}</div>
+              </div>
+            </div>
+            <div class="index-value">${value.toLocaleString()}</div>
+            <div class="change ${isPositive ? 'positive' : 'negative'}">
+              ${isPositive ? '+' : ''}${change}%&nbsp;&nbsp;${isPositive ? '+' : ''}${changePoints.toFixed(2)}
+            </div>
+          `;
+          grid.appendChild(card);
+        });
+
+        // Update Chart.js with sample data (or fetch historical)
+        updateChart(rates);
+      } catch (error) {
+        console.error('Error fetching data:', error);
+      }
+    }
+
+    // Simple Chart.js line chart for S&P 500 (mock data)
+    function updateChart(rates) {
+      const ctx = document.getElementById('indicesChart').getContext('2d');
+      new Chart(ctx, {
+        type: 'line',
+        data: {
+          labels: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri'],
+          datasets: [{
+            label: 'S&P 500',
+            data: [6834, 6820, 6840, 6830, rates['S&P 500'] || 6834],
+            borderColor: '#dc2626',
+            backgroundColor: 'rgba(220, 38, 38, 0.1)',
+            tension: 0.1
+          }]
+        },
+        options: {
+          responsive: true,
+          scales: { y: { beginAtZero: false } }
+        }
+      });
+    }
+
+    // Fetch on load and every 30s
+    fetchIndices();
+    setInterval(fetchIndices, 30000);
+
+    // TradingView script loads automatically
+  </script>
+</body>
+</html>

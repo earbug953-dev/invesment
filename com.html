@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/com.css">
+    <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.2.0/css/line.css">
+    <link rel="stylesheet" href="css/stycle..css">
+</head>
+<body>
+    <header>
+        <div class="h-main-con container">
+            <a href="">
+                <h3>SUNHILL</h3>
+            </a>
+            <input type="checkbox" id="click">
+            <UL class="menu" id="menu">
+                <li><a href="conoo.html">Home</a></li>
+                <li><a href="com.html">Packages</a></li>
+                <li><a href="depo.html">Deposit</a></li>
+                <li><a href="">Withdraw</a></li>
+                <li><a href="">Transactions</a></li>
+                <li><a href="">profile</a></li>
+            </UL>
+
+
+            <label id="toggle-btn" for="">
+                <i id="open-icon" class="uil uil-bars icon"></i>
+                <i id="close-icon" class="uil uil-times icon"></i>
+            </label>
+
+        </div>
+    </header>
+
+
+    <section>
+        <div class="container packages">
+            <h1>Investment Plans</h1>
+            <div class="packet-main">
+                <div class="h5">
+                    <h5>Choose a plan to invest</h5>
+                    <p>Make your money work for you and earn profits by investing in our world-class auto-trading packages.</p>
+                </div>
+                
+                <div class="packets">
+                    <div class="acc">
+                        <p>ACCOUNT BALANCE</p>
+                        <h4>$0.00</h4>
+                    </div>
+
+                    <p class="p">Choose a plan</p>
+
+                    <div class="packets-sub">
+                        
+                        <div class="packet">
+                            <h2>Basic AI Plan</h2>
+                            <div class="com">
+                                <p>Investment: $100 - $999</p>
+                                <p>Return: 5% daily for 10 days</p>
+                                <p>Total Return: 150%</p>
+                            </div>
+                            <form action="">
+                                <div class="accc">
+                                    
+                                    <p>Amount to invest</p>
+                                    <input type="number" placeholder="$100.00" min="100.00" max="999.00" required>
+                                    <button>Invest Now</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="packet">
+                            <h2>Standard AI Plan</h2>
+                            <div class="com">
+                                <p>Investment: $1,000 - $4,999</p>
+                                <p>Return: 7% daily for 15 days</p>
+                                <p>Total Return: 205%</p>
+                            </div>
+                            <form action="">
+                                <div class="accc">
+                                    <p>Amount to invest</p>
+                                    <input type="number" placeholder="$1,000.00" min="1000.00" max="4999.00" required>
+                                    <button>Invest Now</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="packet">
+                            <h2>Premium AI Plan</h2>
+                            <div class="com">
+                                <p>Investment: $5,000 - $9,999</p>
+                                <p>Return: 10% daily for 20 days</p>
+                                <p>Total Return: 300%</p>
+                            </div>
+                            <form action="">
+                                <div class="accc">
+                                    <p>Amount to invest</p>
+                                    <input type="number" placeholder="$5,000.00" min="5000.00" max="9999.00" required>
+                                    <button>Invest Now</button>
+                                </div>
+                            </form>
+                        </div>
+                        <div class="packet">
+                            <h2>VIP AI Plan</h2>
+                            <div class="com">
+                                <p>Investment: $10,000 and above</p>
+                                <p>Return: 15% daily for 25 days</p>
+                                <p>Total Return: 475%</p>
+                            </div>
+                            <form action="">
+                                <div class="accc">
+                                    <p>Amount to invest</p>
+                                    <input type="number" placeholder="$10,000.00" min="10000.00" required>
+                                    <button>Invest Now</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="c-r container">
+            <p>&copy; <span id="year" style="color: red;"></span> SUNHILL. All rights reserved</p>
+    </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+</body>
+</html>

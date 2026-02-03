@@ -1,0 +1,747 @@
+
+
+body {
+    /* height: 500vh; */
+    background-color: black;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+}
+
+.containerr {
+    width: 90%;
+    max-width: 90%;
+    margin-inline: auto;
+}
+/* TradingView-style testimonial section */
+.tv-testimonials-container {
+  background: white;
+  padding: 40px;
+  border-radius: 16px;
+  margin-top: 40px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.06);
+}
+
+.tv-testimonials-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 26px;
+  color: #1e293b;
+  font-weight: 700;
+}
+
+.tv-testimonials-slider {
+  display: flex;
+  overflow: hidden;
+  position: relative;
+}
+
+.tv-testimonial-card {
+  min-width: 100%;
+  transition: transform 0.4s ease-in-out;
+  padding: 20px;
+  text-align: center;
+}
+
+.tv-quote {
+  font-size: 18px;
+  color: #334155;
+  margin-bottom: 20px;
+  font-style: italic;
+}
+
+.tv-user {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+}
+
+.tv-user img {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+}
+
+.tv-user div span {
+  font-size: 13px;
+  color: #64748b;
+}
+
+.tv-controls {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.tv-btn {
+  background: #f59e0b;
+  color: white;
+  border: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  font-size: 22px;
+  cursor: pointer;
+  margin: 0 10px;
+  transition: background 0.2s;
+}
+
+.tv-btn:hover {
+  background: #d97706;
+}
+
+
+html {
+    scroll-behavior: smooth;
+}
+
+
+p {
+    line-height: 160%;
+}
+
+.cta-btn {
+  padding: 12px 30px;
+  font-size: 1.1rem;
+  background-color: #ffcc00;
+  color: #001f3f;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.cta-btn:hover {
+  background-color: #e6b800;
+  transform: scale(1.05);
+}
+
+
+
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    right: 0;
+    left: 0;
+    width: 100%;
+    height: 70px;
+    box-shadow: 0 10px 10px rgb(0, 0, 0, 0.2);
+    z-index: 1000;
+    background-color: black; 
+    color: white; 
+    text-decoration: white; 
+    border-bottom: 2px solid gray;
+}
+
+#toggle-btn {
+    display: none;
+}
+
+
+#click {
+    opacity: 0;
+}
+
+
+.h-main-con {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 70px;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------tablet------------------ */
+
+
+
+
+
+
+@media screen and (max-width: 1024px) {
+
+            .menu {
+                position: fixed;
+                top: 71px;
+                right: -400px;
+                
+                flex-direction: column;
+                gap: 0;
+                background-color: black;
+                padding: 50px 0;
+                width: 250px;
+                transition: 1s ease;
+                
+            }
+
+            .menu li  {
+                padding: 10px 0;
+            /* border: 2px solid gray; */
+            }
+
+
+
+            .menu li a {
+                color: aliceblue;
+                font-size: 25px;
+                padding-left: 20px;
+            }
+
+
+
+                #toggle-btn {
+                display: flex;
+                /* background-color: blueviolet; */
+                /* padding: 5px 10px; */
+            }
+
+            .icon {
+                font-size: 30px;
+            }
+                
+            #click {
+                height: 100px;
+                width: 100px;
+                position: absolute;
+                right: 10px;
+                opacity: 0;
+            }
+
+            #click:checked ~ .menu {
+
+                right: 0;
+
+            }
+
+            #click:checked ~ #toggle-btn #open-icon {
+                display: none;
+            }
+
+            #close-icon {
+                display: none;
+            }
+
+            #click:checked ~ #toggle-btn #close-icon {
+                display: block;
+            }
+
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* -------------------mobile------------------ */
+
+
+
+
+
+
+@media screen and (max-width: 786px) {
+    
+}
